@@ -22,7 +22,8 @@ cmd = [
     "-i", str(cta),
     "-filter_complex",
     "[0][2]overlay=W-300-50:50:format=auto[tmp];"
-    "[tmp][3]overlay=0:H-h-80:enable='between(t,60,85)'[vout]",
+    "[3]format=rgba,colorkey=0x00BF63:0.3:0.1[cta];"
+    "[tmp][cta]overlay=0:0:enable='between(t,60,85)'[vout]",
     "-map", "[vout]",
     "-map", "1:a",
     "-c:v", "libx264", "-preset", "fast", "-crf", "16",

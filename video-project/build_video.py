@@ -253,7 +253,8 @@ def step4_build_video(audio_path, logo_path, cta_path):
         "-i", str(cta_path),
         "-filter_complex", (
             f"[0][2]overlay=W-{logo_w}-50:50:format=auto[tmp];"
-            f"[tmp][3]overlay=0:H-h-80:enable='between(t,{cta_start},{cta_end})'[vout]"
+            "[3]format=rgba,colorkey=0x00BF63:0.3:0.1[cta];"
+            f"[tmp][cta]overlay=0:0:enable='between(t,{cta_start},{cta_end})'[vout]"
         ),
         "-map", "[vout]",
         "-map", "1:a",
