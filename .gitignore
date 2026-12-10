@@ -4,3 +4,4 @@ video-project/output/
 *.mp3
 __pycache__/
 .env
+videos/*/images/
