@@ -1,0 +1,6 @@
+video-project/output/
+*.mp4
+*.aac
+*.mp3
+__pycache__/
+.env
