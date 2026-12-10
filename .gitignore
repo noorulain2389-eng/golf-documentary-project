@@ -1,7 +1,7 @@
-video-project/output/
+.env
+runs/
+video-project/
+__pycache__/
 *.mp4
 *.aac
 *.mp3
-__pycache__/
-.env
-videos/*/images/
